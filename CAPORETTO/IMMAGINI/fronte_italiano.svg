@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800">
-<rect width="1400" height="800" fill="#526c58"/>
-<path d="M0 510L190 280 330 420 510 170 690 390 860 120 1030 370 1190 220 1400 490V800H0Z" fill="#83947c"/>
-<path d="M0 610L210 430 360 550 560 310 740 540 940 270 1120 520 1320 370 1400 470V800H0Z" fill="#b5b69a"/>
-<path d="M0 700Q240 650 430 700T820 690T1400 710V800H0Z" fill="#d6cdb2"/>
-<g fill="none" stroke="#e9e5d7" stroke-width="3" opacity=".6"><path d="M90 590L250 420 390 550 570 300 760 540 950 260 1130 500"/><path d="M200 660L390 500 540 610 720 410 900 600 1090 390 1280 580"/></g>
-<text x="75" y="100" fill="#f5f1e7" font-family="Georgia" font-size="58">IL FRONTE ITALIANO</text>
-<text x="80" y="150" fill="#e4dfce" font-family="Arial" font-size="22" letter-spacing="7">ALPI · ISONZO · PIAVE · 1915–1918</text>
-</svg>
