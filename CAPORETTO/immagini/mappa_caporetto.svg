@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Schema geografico della battaglia di Caporetto</title>
+<desc id="descrizione">Illustrazione schematica con Caporetto, l'Isonzo, Udine e il Piave e una freccia verso la ritirata italiana.</desc>
+<rect width="1000" height="480" fill="#e9e5d7"/>
+<path d="M0 0H1000V480H0Z" fill="#e9e5d7"/>
+<path d="M0 110 Q150 45 260 110 T520 105 T780 95 T1000 130 L1000 0H0Z" fill="#c6d0bb"/>
+<path d="M0 330 Q150 270 300 330 T600 315 T1000 340 V480H0Z" fill="#c6d0bb"/>
+<path d="M180 0 Q260 90 220 170 T300 300 T260 480" fill="none" stroke="#7195a0" stroke-width="13" opacity=".8"/>
+<path d="M0 400 Q180 350 360 390 T700 385 T1000 405" fill="none" stroke="#7195a0" stroke-width="17" opacity=".9"/>
+<path d="M735 120 C650 180 570 220 475 270 S320 335 240 380" fill="none" stroke="#a6533d" stroke-width="9" stroke-dasharray="14 12"/>
+<path d="M240 380 l25 -2 -12 21" fill="none" stroke="#a6533d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#203d31" font-family="Arial" font-size="24" font-weight="bold">
+<text x="690" y="95">CAPORETTO</text><text x="410" y="250">UDINE</text><text x="120" y="445">PIAVE</text>
+</g>
+<g fill="#a6533d"><circle cx="740" cy="125" r="11"/><circle cx="430" cy="270" r="9"/><circle cx="235" cy="390" r="9"/></g>
+<g fill="#53645a" font-family="Arial" font-size="18"><text x="80" y="180">ISONZO</text><text x="640" y="445">RITIRATA ITALIANA (SCHEMA)</text></g>
+<path d="M50 50h180" stroke="#203d31" stroke-width="3"/><text x="50" y="38" fill="#203d31" font-family="Arial" font-size="16">FRONTE ITALIANO · 1917</text>
+</svg>
