@@ -1,1 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web app scolastica sulla Prima guerra mondiale e la battaglia di Caporetto.">
+  <title>La Prima guerra mondiale | Caporetto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inizio">STORIA IN BREVE</a>
+    <nav aria-label="Navigazione principale">
+      <a href="#guerra">La guerra</a>
+      <a href="#caporetto">Caporetto</a>
+      <a href="#perdite">Le perdite</a>
+      <a href="#fonti">Fonti</a>
+    </nav>
+  </header>
 
+  <main>
+    <section class="hero" id="inizio">
+      <div class="hero-content">
+        <p class="eyebrow">1914 — 1918 · STORIA CONTEMPORANEA</p>
+        <h1>La Prima<br>guerra mondiale</h1>
+        <p class="hero-subtitle">Un conflitto che cambiò l'Europa e il mondo. Un approfondimento sulla battaglia di Caporetto e sulle sue conseguenze per l'Italia.</p>
+        <a class="button" href="#guerra">Inizia il percorso <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-stamp">1914<br><span>—</span><br>1918</div>
+    </section>
+
+    <section class="section intro-grid" id="guerra">
+      <div>
+        <p class="eyebrow">01 / IL CONTESTO</p>
+        <h2>Una guerra<br><em>mondiale</em></h2>
+      </div>
+      <div class="intro-text">
+        <p id="periodo">Caricamento dei dati...</p>
+        <p>La Prima guerra mondiale fu un conflitto combattuto soprattutto in Europa, ma coinvolse anche territori in Africa, Asia e Medio Oriente. Fu caratterizzata dalla guerra di trincea, dall'uso di nuove armi e da enormi perdite umane.</p>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="section-heading">
+        <div><p class="eyebrow">LE ORIGINI</p><h2>Perché iniziò?</h2></div>
+        <p>Le cause si accumularono per anni. L'attentato di Sarajevo fu la scintilla che fece esplodere le tensioni.</p>
+      </div>
+      <div id="cause" class="number-grid"><p class="loading">Caricamento...</p></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">I DUE SCHIERAMENTI</p><h2>Le alleanze</h2></div>
+        <p>Gli accordi tra gli Stati contribuirono ad allargare il conflitto. Le alleanze cambiarono durante la guerra.</p>
+      </div>
+      <div id="alleanze" class="alliance-grid"><p class="loading">Caricamento...</p></div>
+      <p class="small-note">Nota: l'Italia era legata alla Triplice Alleanza prima della guerra, ma rimase neutrale nel 1914 e passò con l'Intesa nel 1915.</p>
+    </section>
+
+    <section class="section soft">
+      <div class="section-heading">
+        <div><p class="eyebrow">1914 — 1918</p><h2>Le tappe principali</h2></div>
+        <p>Seleziona un anno per leggere gli avvenimenti più importanti.</p>
+      </div>
+      <div id="fasi" class="timeline"><p class="loading">Caricamento...</p></div>
+    </section>
+
+    <section class="caporetto" id="caporetto">
+      <div class="caporetto-heading">
+        <p class="eyebrow">02 / IL FRONTE ITALIANO · 1917</p>
+        <h2>La battaglia<br>di Caporetto</h2>
+        <p id="caporetto-intro">Caricamento dei dati...</p>
+      </div>
+      <div class="map-panel">
+        <img src="immagini/mappa_caporetto.svg" alt="Mappa schematica dell'area del fronte di Caporetto e della ritirata verso il Piave">
+        <p class="caption">Schema illustrativo non in scala: area di Caporetto e direzione generale della ritirata italiana verso il Piave.</p>
+      </div>
+      <div class="section cap-timeline-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">CRONOLOGIA INTERATTIVA</p><h2>Come si svolse</h2></div>
+          <p>Usa il menu per selezionare un momento della battaglia.</p>
+        </div>
+        <label for="evento-select">Scegli un evento</label>
+        <select id="evento-select"><option>Caricamento...</option></select>
+        <article id="evento-dettaglio" class="event-detail" aria-live="polite"></article>
+      </div>
+      <div class="section consequences-grid">
+        <div><p class="eyebrow">LE CAUSE DELLA SCONFITTA</p><h3>Perché l'Italia fu sconfitta?</h3><ul id="cause-caporetto"></ul></div>
+        <div><p class="eyebrow">GLI EFFETTI</p><h3>Che cosa cambiò?</h3><ul id="conseguenze-caporetto"></ul></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="perdite">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 / I COSTI DEL CONFLITTO</p><h2>Le perdite umane</h2></div>
+        <p>Le cifre sono stime: possono cambiare in base ai criteri utilizzati dalle fonti storiche.</p>
+      </div>
+      <label for="paese-select">Seleziona un Paese</label>
+      <select id="paese-select"><option>Caricamento...</option></select>
+      <div id="perdita-dettaglio" class="loss-card" aria-live="polite"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Paese</th><th>Schieramento</th><th>Militari morti (stima)</th></tr></thead>
+          <tbody id="tabella-perdite"><tr><td colspan="3">Caricamento...</td></tr></tbody>
+        </table>
+      </div>
+      <h3 class="subheading">Anche i materiali e le città pagarono un prezzo</h3>
+      <div id="perdite-materiali" class="material-grid"></div>
+      <p id="nota-perdite" class="small-note"></p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">DOPO LA GUERRA</p><h2>Le conseguenze</h2></div>
+        <p>Il conflitto ridisegnò i confini europei e lasciò problemi politici, economici e sociali.</p>
+      </div>
+      <div id="conseguenze" class="number-grid"></div>
+    </section>
+
+    <section class="sources" id="fonti">
+      <div><p class="eyebrow">APPROFONDIMENTI</p><h2>Fonti e sitografia</h2></div>
+      <ul>
+        <li><a href="https://www.loc.gov/" target="_blank" rel="noopener">Library of Congress</a> — materiali storici e documentazione sulla Prima guerra mondiale.</li>
+        <li><a href="https://www.britannica.com/event/World-War-I" target="_blank" rel="noopener">Encyclopaedia Britannica</a> — quadro generale del conflitto e delle perdite.</li>
+        <li><a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">United States Holocaust Memorial Museum</a> — contesto storico della Prima guerra mondiale.</li>
+        <li><a href="https://www.artericerca.com/Pubblicazioni/La%20Battaglia%20di%20Caporetto%201917.htm" target="_blank" rel="noopener">ArteRicerca — La battaglia di Caporetto 1917</a>.</li>
+      </ul>
+      <p class="small-note">I dati numerici presenti in questa applicazione sono indicativi e arrotondati. Per una ricerca approfondita è consigliabile confrontare più fonti storiche.</p>
+    </section>
+  </main>
+
+  <footer><span>PROGETTO SCOLASTICO · STORIA</span><span>La Prima guerra mondiale · 1914–1918</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
